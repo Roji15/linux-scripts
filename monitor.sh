@@ -1,2 +1,3 @@
 hostname
 uptime
+free -h
